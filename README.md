@@ -6,7 +6,7 @@ Right now I'm a full-stack intern at Pluxbox, working with Vue 3, GraphQL and No
 
 ## Open source
 
-- [Dreamshift #8408](https://github.com/dreamshiftdev/dreamshift/pull/8408): the element picker now names the right file for content inside a Vue slot (PR open)
+- [Dreamshift #8408](https://github.com/dreamshiftdev/dreamshift/pull/8408): fixed the element picker so it names the right file for content inside a Vue slot (merged December 2026)
 
 ## Projects
 
